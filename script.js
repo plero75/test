@@ -51,8 +51,7 @@ buildDashboard();fetchWeather();fetchNews();
 setInterval(buildDashboard,60000);
 setInterval(fetchWeather,1800000);
 setInterval(fetchNews,300000);
-=======
-const proxy = 'https://ratp-proxy.hippodrome-proxy42.workers.dev/?url=';
+ const proxy = 'https://ratp-proxy.hippodrome-proxy42.workers.dev/?url=';
 
 // Arrêts par station
 const stops = {
@@ -174,4 +173,25 @@ async function renderAll() {
 // Lancer
 renderAll();
 setInterval(renderAll, 30000);
->>>>>>> 56224b15665db4e308631ac4cc75593ef551c430
+document.addEventListener('DOMContentLoaded', () => {
+  buildDashboard();
+  fetchWeather();
+  fetchNews();
+});
+// Initialisation du dashboard
+document.addEventListener('DOMContentLoaded', () => {
+  buildDashboard();
+  fetchWeather();
+  fetchNews();
+} 
+););
+setInterval(buildDashboard, 60000);
+setInterval(fetchWeather, 1800000);
+setInterval(fetchNews, 300000);       
+
+
+document.addEventListener('DOMContentLoaded', () => {
+  buildDashboard();
+  fetchWeather();
+  fetchNews();
+}
